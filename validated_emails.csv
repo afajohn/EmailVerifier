@@ -1,0 +1,16 @@
+email,syntax_valid,has_mx_record,smtp_checked,smtp_status,smtp_code,smtp_message,overall_status
+invalid-email,False,False,False,invalid,,Invalid syntax,invalid_syntax
+no-at-symbol.com,False,False,False,invalid,,Invalid syntax,invalid_syntax
+user@nonexistent-domain-xyz12345.com,True,False,False,unknown,,No MX records found,no_mx
+john.doe@example.com,True,True,True,unknown,,All MX hosts failed or returned ambiguous responses,unknown
+redwolftax@gmail.com,True,True,True,valid,250,2.1.5 OK 5a478bee46e88-2ae4cd5a016si18545666eec.45 - gsmtp,valid
+riikshitishaanchand69@gmail.com,True,True,True,valid,250,2.1.5 OK 5a478bee46e88-2ae60ac8dc4si2615110eec.84 - gsmtp,valid
+samerzzzz@gmail.com,True,True,True,valid,250,2.1.5 OK 5a478bee46e88-2ae60ac86ccsi1962638eec.65 - gsmtp,valid
+jimswiley@gmail.com,True,True,True,valid,250,2.1.5 OK a92af1059eb24-11f2e1bc012si68527200c88.2 - gsmtp,valid
+curtis.brian.2218@gmail.com,True,True,True,valid,250,2.1.5 OK a92af1059eb24-11f2e30dc50si56850636c88.79 - gsmtp,valid
+jane.smith@gmail.com,True,True,True,invalid,552,"5.2.2 The recipient's inbox is out of storage space and inactive. Please
+5.2.2 direct the recipient to
+5.2.2  https://support.google.com/mail/?p=OverQuotaPerm a92af1059eb24-11f2e307694si74778217c88.51 - gsmtp",invalid_smtp
+matt.robey@hotmail.co.uk,True,True,True,valid,250,2.1.5 Recipient OK,valid
+support@yahoo.com,True,True,True,valid,250,recipient <support@yahoo.com> ok,valid
+rrgoldmine@me.com,True,True,True,unknown,,All MX hosts failed or returned ambiguous responses,unknown
